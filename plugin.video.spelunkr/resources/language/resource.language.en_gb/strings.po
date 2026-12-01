@@ -1,0 +1,45 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plugin.video.spelunkr\n"
+"Language: en_GB\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "#32000"
+msgid "Tuning the lineup..."
+msgstr "Tuning the lineup..."
+
+msgctxt "#32010"
+msgid "Channel guide"
+msgstr "Channel guide"
+
+msgctxt "#32011"
+msgid "Refresh this channel"
+msgstr "Refresh this channel"
+
+msgctxt "#32012"
+msgid "Channel refreshed"
+msgstr "Channel refreshed"
+
+msgctxt "#32020"
+msgid "Playback"
+msgstr "Playback"
+
+msgctxt "#32021"
+msgid "Prefer the live version feed (falls back to the snapshot)"
+msgstr "Prefer the live version feed (falls back to the snapshot)"
+
+msgctxt "#32022"
+msgid "Play commercials during ad breaks"
+msgstr "Play commercials during ad breaks"
+
+msgctxt "#32023"
+msgid "Show station idents and countdowns during breaks"
+msgstr "Show station idents and countdowns during breaks"
+
+msgctxt "#32024"
+msgid "Play bump music during station idents"
+msgstr "Play bump music during station idents"
+
+msgctxt "#32025"
+msgid "Pre-buffer large MP4 metadata blocks"
+msgstr "Pre-buffer large MP4 metadata blocks"

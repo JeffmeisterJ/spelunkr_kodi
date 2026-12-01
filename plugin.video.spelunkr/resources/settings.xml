@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings>
+    <category label="32020">
+        <setting id="prefer_live" type="bool" label="32021" default="false"/>
+        <setting id="play_commercials" type="bool" label="32022" default="true"/>
+        <setting id="show_bump_cards" type="bool" label="32023" default="true"/>
+        <setting id="bump_audio" type="bool" label="32024" default="true"/>
+        <setting id="buffer_large_moov" type="bool" label="32025" default="true"/>
+    </category>
+</settings>

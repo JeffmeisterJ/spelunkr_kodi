@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.spelunkr"
+       name="Spelunkr"
+       version="1.0.2"
+       provider-name="Spelunkr Kodi">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+
+    <extension point="xbmc.service" library="service.py" start="startup"/>
+
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_gb">Cable TV, but weirder</summary>
+        <description lang="en_gb">Watch Spelunkr's 24/7 synchronized channels of forgotten Internet Archive video on your Kodi box. The add-on rebuilds the same broadcast timeline the website uses, so every programme starts at the same moment it does on spelunkr.tv.</description>
+        <disclaimer lang="en_gb">Spelunkr and the programmes it schedules belong to their respective owners. This add-on is an unofficial client for the public Spelunkr schedule; it hosts no video.</disclaimer>
+        <platform>all</platform>
+        <license>GPL-2.0-or-later</license>
+        <website>https://spelunkr.tv/</website>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
