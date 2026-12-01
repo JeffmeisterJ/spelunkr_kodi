@@ -1,0 +1,45 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify tag matches add-on version
+        run: |
+          version=$(python3 -c "import pathlib, re; print(re.search(r'<addon[^>]*\\bversion=\"([^\"]+)\"', pathlib.Path('plugin.video.spelunkr/addon.xml').read_text()).group(1))")
+          tag="${GITHUB_REF_NAME#v}"
+          echo "add-on version: ${version}"
+          echo "tag version:    ${tag}"
+          test "${version}" = "${tag}"
+
+      - name: Run schedule tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Build installable zip
+        run: python3 tools/build_zip.py
+
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.zip
+          fail_on_unmatched_files: true
+          generate_release_notes: true
+          token: ${{ secrets.GITHUB_TOKEN }}

@@ -15,6 +15,8 @@ plugin.video.spelunkr/
     ├── lib/
     │   ├── api.py          snapshot feeds, caching, archive.org URLs
     │   ├── schedule.py     deterministic schedule engine (website port)
+    │   ├── proxy.py        loopback moov-block cache for large MP4s
+    │   ├── status.py       cached now/next for the channel list
     │   ├── ui.py           channel list and guide
     │   └── playback.py     resolution, station idents, sync state
     ├── media/              generated channel tiles and fanart
@@ -27,7 +29,7 @@ Build the installable zip:
 
 ```sh
 python3 tools/build_zip.py
-# dist/plugin.video.spelunkr-1.0.0.zip
+# dist/plugin.video.spelunkr-<version>.zip
 ```
 
 In Kodi: **Add-ons → Install from zip file**, choose the zip, then open
@@ -37,6 +39,18 @@ required.
 The add-on is also usable directly from a source checkout: copy
 `plugin.video.spelunkr/` into your Kodi `addons` directory and restart Kodi so
 the service loads.
+
+## Releases
+
+Releases are produced by GitHub Actions when a `v*` tag is pushed. The workflow
+runs the schedule tests, verifies that the tag matches the version in
+`plugin.video.spelunkr/addon.xml`, builds the installable zip, and attaches it
+to the GitHub release.
+
+```sh
+git tag v1.0.2
+git push origin v1.0.2
+```
 
 ## What it does
 
