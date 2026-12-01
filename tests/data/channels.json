@@ -1,0 +1,43 @@
+{
+ "channels": [
+  {
+   "id": "saturday-morning",
+   "pointer": {
+    "v": 26,
+    "manifest": "manifests/saturday-morning/v26.json",
+    "details": "details/saturday-morning/v26.json",
+    "epochMs": 1794983961710,
+    "effectiveAtMs": 1794983961710,
+    "startIndex": 52
+   },
+   "manifest": "saturday-morning.v26.json",
+   "platform": "platform/2051023bbbf18018.json"
+  },
+  {
+   "id": "come-on-down",
+   "pointer": {
+    "v": 16,
+    "manifest": "manifests/come-on-down/v16.json",
+    "details": "details/come-on-down/v16.json",
+    "epochMs": 1795294536482,
+    "effectiveAtMs": 1795294536482,
+    "startIndex": 136
+   },
+   "manifest": "come-on-down.v16.json",
+   "platform": "platform/82bf191155d213ec.json"
+  },
+  {
+   "id": "fallout-shelter",
+   "pointer": {
+    "v": 19,
+    "manifest": "manifests/fallout-shelter/v19.json",
+    "details": "details/fallout-shelter/v19.json",
+    "epochMs": 1794980752738,
+    "effectiveAtMs": 1794980752738,
+    "startIndex": 106
+   },
+   "manifest": "fallout-shelter.v19.json",
+   "platform": "platform/2051023bbbf18018.json"
+  }
+ ]
+}
