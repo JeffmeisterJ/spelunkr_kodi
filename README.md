@@ -40,18 +40,6 @@ The add-on is also usable directly from a source checkout: copy
 `plugin.video.spelunkr/` into your Kodi `addons` directory and restart Kodi so
 the service loads.
 
-## Releases
-
-Releases are produced by GitHub Actions when a `v*` tag is pushed. The workflow
-runs the schedule tests, verifies that the tag matches the version in
-`plugin.video.spelunkr/addon.xml`, builds the installable zip, and attaches it
-to the GitHub release.
-
-```sh
-git tag v1.0.2
-git push origin v1.0.2
-```
-
 ## What it does
 
 - **Channel list** with the dial number, artwork, the current programme, time
